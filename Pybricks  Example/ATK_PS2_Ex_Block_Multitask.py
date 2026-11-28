@@ -1,0 +1,48 @@
+# pybricks blocks file:{"blocks":{"languageVersion":0,"blocks":[{"type":"blockGlobalSetup","id":"bjK,wS1MYO7aiYkFSwd{","x":129,"y":-94,"deletable":false,"next":{"block":{"type":"variables_set_prime_hub","id":"FN9~QoSm1]F0L,k{VYly","extraState":{"optionLevel":0},"fields":{"VAR":{"id":")4#]@xjurZT]u5eOgzxw"}},"next":{"block":{"type":"variables_setup_imported_function","id":"{~%])VAun2U=F^:2x}YA","fields":{"FROM_MODULE":"ATK_PS2_Lib","VAR":{"id":"ZbB9Qr|z0`2|((.b9pxW"}},"next":{"block":{"type":"variables_setup_imported_function","id":"+0nol*L6oxR2QgyN.4NY","fields":{"FROM_MODULE":"ATK_PS2_Lib","VAR":{"id":"aJ:`@esGWtL6*6q4SB|A"}},"next":{"block":{"type":"variables_setup_imported_function","id":"^SO(`!|AVBzTjJDQBL6n","fields":{"FROM_MODULE":"ATK_PS2_Lib","VAR":{"id":"t4n|!t`yO,T7c0ws.J.$"}},"next":{"block":{"type":"variables_setup_imported_function","id":"xXM7|An_TuH*|zA:|BZ=","fields":{"FROM_MODULE":"ATK_PS2_Lib","VAR":{"id":"(sMUGizWH8l|gFndN6]$"}},"next":{"block":{"type":"variables_setup_imported_function","id":"V.zL()2EW;)zxXooe.fq","fields":{"FROM_MODULE":"ATK_PS2_Lib","VAR":{"id":"X%HMyWphZYz0hz5P%:Tr"}},"next":{"block":{"type":"variables_setup_imported_function","id":")v80C%.Msh9)4;xI6f@v","fields":{"FROM_MODULE":"ATK_PS2_Lib","VAR":{"id":"BGO)nBDL#Y8mTkH9]q,k"}},"next":{"block":{"type":"variables_setup_imported_function","id":"dD.q3lQ5HaVpTZ`SZA;R","fields":{"FROM_MODULE":"ATK_PS2_Lib","VAR":{"id":"f-Ym3EA_%(y/ilciQT6."}},"next":{"block":{"type":"variables_setup_imported_function","id":"8-#OnP%d?^M.l5@l-_n|","fields":{"FROM_MODULE":"ATK_PS2_Lib","VAR":{"id":"x]d4SyW`j8SHP4sU|^1c"}},"next":{"block":{"type":"variables_setup_imported_function","id":"T@6J5qCJ+zF(M7+PWre~","fields":{"FROM_MODULE":"ATK_PS2_Lib","VAR":{"id":"N6lP[QjNCWei,w#qAhTh"}},"next":{"block":{"type":"variables_setup_imported_function","id":"jxs8-3a9w]LQMdKMjMbo","fields":{"FROM_MODULE":"ATK_PS2_Lib","VAR":{"id":"8Ed*A%I1!H@@Cl}4P*@Z"}},"next":{"block":{"type":"variables_setup_any","id":"n)n17s,ai#X^vTb:$?0U","fields":{"VAR":{"id":")Ro_|wOs0b:=LKiUl12C"}},"inputs":{"VALUE0":{"shadow":{"type":"blockMathNumber","id":"[Ajz@B+v##+U{5PRhsug","fields":{"NUM":0}}}},"next":{"block":{"type":"variables_setup_any","id":"rg,dAcw3g+2kvTk:.Wk|","fields":{"VAR":{"id":"~ud:S[nFLwq}+Mma#cUL"}},"inputs":{"VALUE0":{"shadow":{"type":"blockMathNumber","id":"YSWgj~`Z;XFLClz]A3|G","fields":{"NUM":0}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}},{"type":"blockGlobalStart","id":"3tJe|AWl0baN(wH9a$@.","x":604,"y":-88,"deletable":false,"next":{"block":{"type":"blockComment","id":"U1|pecCdl7:KxmDbmQyU","fields":{"FIELDNAME":"Date   : 2026.11.08"},"next":{"block":{"type":"blockComment","id":"FSG0W5DGLC`j2zdN{/iU","fields":{"FIELDNAME":"A sample shows using Multitask to reading the PS2 gamepad"},"next":{"block":{"type":"blockImportTaskCallStatement","id":".-1`yXV$#8o^R:m%AvUp","extraState":{"optionLevel":0},"inputs":{"VAR":{"shadow":{"type":"variables_get_imported_function","id":"0Zo7qNj}f99KJEA0-Z]_","fields":{"VAR":{"id":"ZbB9Qr|z0`2|((.b9pxW","name":"ps2_init","type":"FunctionImported"}}}}},"next":{"block":{"type":"blockMultiTask","id":"II#qFD1OCmGLnv^_%KeL","extraState":{"optionLevel":0},"fields":{"METHOD":"MULTITASK_ALL"},"inputs":{"TASK0":{"block":{"type":"blockFunctionCallerStatement","id":"8.UzSWb:w}Qvt?b}T.l]","extraState":{"optionLevel":0},"fields":{"ICON":"TASK","VAR":{"id":"FW{zB($l|hrvPUgSkQt="}}}},"TASK1":{"block":{"type":"blockFunctionCallerStatement","id":"%@}?F-)n(#O~,wuVw!:H","extraState":{"optionLevel":0},"fields":{"ICON":"TASK","VAR":{"id":".GkjoVqJQcH[}BWP2oRq"}}}}}}}}}}}}}},{"type":"variables_setup_function","id":"A]01u9I)Cx*QI?OM}Zq[","x":603,"y":301,"extraState":{"optionLevel":0},"fields":{"ICON":"TASK","VAR":{"id":".GkjoVqJQcH[}BWP2oRq"}},"inputs":{"STACK":{"block":{"type":"blockFlowWhile","id":"5LK6I,Z?|R:vtl!ZCCk/","fields":{"MODE":"WHILE"},"inputs":{"BOOL":{"shadow":{"type":"blockLogicTrue","id":"Gk5M{d;~tH8Vpj@9/Z37"}},"DO":{"block":{"type":"blockVariableSetValue","id":"H$21nk8bDgf/^A(]K;oR","inputs":{"VAR":{"shadow":{"type":"variables_get_any","id":"@V77PM@jGa.b51O@l`l(","fields":{"VAR":{"id":"~ud:S[nFLwq}+Mma#cUL","name":"d_ly","type":"Any"}}}},"VALUE0":{"shadow":{"type":"blockMathNumber","id":"}u3aV5q,(15Kdk2~s1FA","fields":{"NUM":0}},"block":{"type":"blockImportTaskCallValue","id":"(`zgW@^rZNekNfeH2Av]","extraState":{"optionLevel":0},"inputs":{"VAR":{"shadow":{"type":"variables_get_imported_function","id":"gCXhi2WrF%~ZW6xlzDdC","fields":{"VAR":{"id":"X%HMyWphZYz0hz5P%:Tr","name":"ps2_ly","type":"FunctionImported"}}}}}}}},"next":{"block":{"type":"blockVariableSetValue","id":"B?Z{e|tnX|@^*$rmtwM5","inputs":{"VAR":{"shadow":{"type":"variables_get_any","id":"v:YfNbQDVS-5EMT_[:96","fields":{"VAR":{"id":")Ro_|wOs0b:=LKiUl12C","name":"d_lx","type":"Any"}}}},"VALUE0":{"shadow":{"type":"blockMathNumber","id":"}u3aV5q,(15Kdk2~s1FA","fields":{"NUM":0}},"block":{"type":"blockImportTaskCallValue","id":"dIU,GRcNqrAFa(#a$p?~","extraState":{"optionLevel":0},"inputs":{"VAR":{"shadow":{"type":"variables_get_imported_function","id":"#_!YW{sguXcf{.n-:aV{","fields":{"VAR":{"id":"N6lP[QjNCWei,w#qAhTh","name":"ps2_lx","type":"FunctionImported"}}}}}}}}}}}}}}}}},{"type":"variables_setup_function","id":"D-:A*(:a-+y[d?`L)NX+","x":608,"y":563,"extraState":{"optionLevel":0},"fields":{"ICON":"TASK","VAR":{"id":"FW{zB($l|hrvPUgSkQt="}},"inputs":{"STACK":{"block":{"type":"blockFlowWhile","id":"kviX]9+OJ0sW,r~CXY;m","fields":{"MODE":"WHILE"},"inputs":{"BOOL":{"shadow":{"type":"blockLogicTrue","id":"96#T4ktYR.F958:^3Q.T"}},"DO":{"block":{"type":"blockWaitTime","id":"9}bSZCyb@=d$HnEu0GH4","inputs":{"VALUE0":{"shadow":{"type":"unit_time","id":"ei8uow-n?Y-(C_?ro7@3","fields":{"VALUE0":100}}}},"next":{"block":{"type":"blockPrint","id":"*8D$-Y:yn0]-emHC)s6z","extraState":{"optionLevel":3},"fields":{"SEP":"SEP_COMMA_SPACE"},"inputs":{"TEXT0":{"shadow":{"type":"text","id":"6gPt{kiPIr?0BV}F.0Ln","fields":{"TEXT":"LX:"}}},"TEXT1":{"shadow":{"type":"text","id":"=HiCNEM8t{j.y%~L5y!i","fields":{"TEXT":"abc"}},"block":{"type":"blockVariableGetValue","id":"~_x+6B4Bt~}OI$Mnjyl2","inputs":{"VAR":{"shadow":{"type":"variables_get_any","id":"R=XA]m/t+.JTwWqrm*}?","fields":{"VAR":{"id":")Ro_|wOs0b:=LKiUl12C","name":"d_lx","type":"Any"}}}}}}},"TEXT2":{"shadow":{"type":"text","id":"t+lewEo,s7+o8CR5u1Pb","fields":{"TEXT":"LY:"}}},"TEXT3":{"shadow":{"type":"text","id":"sHi?!`vTELSDj4P+?yak","fields":{"TEXT":"abc"}},"block":{"type":"blockVariableGetValue","id":"30pmBA~dktDPup6B:Ai#","inputs":{"VAR":{"shadow":{"type":"variables_get_any","id":"p(;L59bb6a!h|0KHO5OO","fields":{"VAR":{"id":"~ud:S[nFLwq}+Mma#cUL","name":"d_ly","type":"Any"}}}}}}}}}}}}}}}}}]},"variables":[{"name":"red","id":"s%/.73Oc?j=T4Mg?wXZD","type":"ColorDef"},{"name":"orange","id":"J~.8S$[Pg2z;+-DmIvq5","type":"ColorDef"},{"name":"yellow","id":"%Ufw6lX)J#QO_nzve#OM","type":"ColorDef"},{"name":"green","id":"pSq9$hl[Gtq{=,Q5gd]G","type":"ColorDef"},{"name":"cyan","id":"Y}dK}NM+Q`#]V_=1fp`q","type":"ColorDef"},{"name":"blue","id":"NZ|_HAZIIF`Eu%T.3+oW","type":"ColorDef"},{"name":"violet","id":"Y)p:##Y}1m+%@s+rpWz;","type":"ColorDef"},{"name":"magenta","id":"Kf2Mwq)tQa1]jhAO1#u)","type":"ColorDef"},{"name":"white","id":"{}[!o3;sx{yF0.IPq[xk","type":"ColorDef"},{"name":"none","id":"ZVs_5:0lb0or,|i!PDBf","type":"ColorDef"},{"name":"prime hub","id":")4#]@xjurZT]u5eOgzxw","type":"PrimeHub"},{"name":"ps2_init","id":"ZbB9Qr|z0`2|((.b9pxW","type":"FunctionImported"},{"name":"ps2_rx","id":"aJ:`@esGWtL6*6q4SB|A","type":"FunctionImported"},{"name":"ps2_ry","id":"t4n|!t`yO,T7c0ws.J.$","type":"FunctionImported"},{"name":"ps2_buttons","id":"(sMUGizWH8l|gFndN6]$","type":"FunctionImported"},{"name":"ps2_ly","id":"X%HMyWphZYz0hz5P%:Tr","type":"FunctionImported"},{"name":"ps2_pressed","id":"f-Ym3EA_%(y/ilciQT6.","type":"FunctionImported"},{"name":"ps2_connected","id":"x]d4SyW`j8SHP4sU|^1c","type":"FunctionImported"},{"name":"ps2_lx","id":"N6lP[QjNCWei,w#qAhTh","type":"FunctionImported"},{"name":"ps2_firmware","id":"8Ed*A%I1!H@@Cl}4P*@Z","type":"FunctionImported"},{"name":"ps2_pins","id":"BGO)nBDL#Y8mTkH9]q,k","type":"FunctionImported"},{"name":"task_SensorRead","id":".GkjoVqJQcH[}BWP2oRq","type":"Function"},{"name":"task_Print","id":"FW{zB($l|hrvPUgSkQt=","type":"Function"},{"name":"d_lx","id":")Ro_|wOs0b:=LKiUl12C","type":"Any"},{"name":"d_ly","id":"~ud:S[nFLwq}+Mma#cUL","type":"Any"},{"name":"data","id":"kW*MB8[mARrie/)E[xZJ","type":"Any"}],"info":{"type":"pybricks","version":"2.1.1"},"workspaceOptions":{"scrollX":-80.9375629944841,"scrollY":-6.863910690758814,"scale":0.6830134553650705}}
+from pybricks.hubs import PrimeHub
+from pybricks.tools import multitask, run_task, wait
+
+from ATK_PS2_Lib import (
+    ps2_buttons,
+    ps2_connected,
+    ps2_firmware,
+    ps2_init,
+    ps2_lx,
+    ps2_ly,
+    ps2_pins,
+    ps2_pressed,
+    ps2_rx,
+    ps2_ry,
+)
+
+# Set up.
+prime_hub = PrimeHub()
+d_lx = 0
+d_ly = 0
+
+async def task_SensorRead():
+    global d_ly, d_lx
+    await wait(0)
+    while True:
+        await wait(0)
+        d_ly = await ps2_ly()
+        d_lx = await ps2_lx()
+
+async def task_Print():
+    await wait(0)
+    while True:
+        await wait(0)
+        await wait(100)
+        print('LX:', d_lx, 'LY:', d_ly, sep=", ")
+
+async def main():
+    # Date   : 2026.11.08
+    # A sample shows using Multitask to reading the PS2 gamepad
+    await ps2_init()
+    await multitask(
+        task_Print(),
+        task_SensorRead(),
+    )
+
+
+run_task(main())
