@@ -31,15 +31,41 @@ The ATK PS2 Gamepad Adapter converts PS2 compatible gamepad (Ex. PS2, MJ2, MJ5, 
 | Data Modes | Mode 9: `LX, LY, RX, RY, BT`; Mode 8: `FW, CONNECTED, —, SIGNATURE` |
 
 ### 2.1 Button Mask
+The button mask (BT) is a single 16-bit integer in which each bit corresponds to one button. Bit 0 is the least significant bit (SELECT) and bit 15 is the most significant bit (SQUARE). A bit is 1 when its button is pressed and 0 when released.
 
-| Bit | Button | Bit | Button | Bit | Button | Bit | Button |
-|---|---|---|---|---|---|---|---|
-| 0 | SELECT | 4 | UP | 8 | L2 | 12 | TRIANGLE |
-| 1 | L3 | 5 | RIGHT | 9 | R2 | 13 | CIRCLE |
-| 2 | R3 | 6 | DOWN | 10 | L1 | 14 | CROSS |
-| 3 | START | 7 | LEFT | 11 | R1 | 15 | SQUARE |
+| Button Pressed | Bit | Calculation | Mask Value (Decimal) | Mask Value (Hex) |
+|---|---|---|---|---|
+| SELECT | 0 | 2⁰ | 1 | `0x0001` |
+| L3 | 1 | 2¹ | 2 | `0x0002` |
+| R3 | 2 | 2² | 4 | `0x0004` |
+| START | 3 | 2³ | 8 | `0x0008` |
+| UP | 4 | 2⁴ | 16 | `0x0010` |
+| RIGHT | 5 | 2⁵ | 32 | `0x0020` |
+| DOWN | 6 | 2⁶ | 64 | `0x0040` |
+| LEFT | 7 | 2⁷ | 128 | `0x0080` |
+| L2 | 8 | 2⁸ | 256 | `0x0100` |
+| R2 | 9 | 2⁹ | 512 | `0x0200` |
+| L1 | 10 | 2¹⁰ | 1024 | `0x0400` |
+| R1 | 11 | 2¹¹ | 2048 | `0x0800` |
+| TRIANGLE | 12 | 2¹² | 4096 | `0x1000` |
+| CIRCLE | 13 | 2¹³ | 8192 | `0x2000` |
+| CROSS | 14 | 2¹⁴ | 16384 | `0x4000` |
+| SQUARE | 15 | 2¹⁵ | 32768 | `0x8000` |
 
-Mask value = 2^bit. Example: CROSS = `0x4000` (16384). When multiple buttons are pressed simultaneously, the value is the sum of the mask values of each button.
+### 2.2 Multi-Button Combination Examples
+Because every button occupies a distinct bit, the sums never collide — each bit in the result still uniquely identifies whether its button is pressed. This is exactly how a bitmask encodes multiple simultaneous key presses in a single number.
+
+| Buttons Pressed | Calculation | Mask Value (Decimal) | Mask Value (Hex) |
+|---|---|---|---|
+| CROSS + CIRCLE | 16384 + 8192 | 24576 | `0x6000` |
+| CROSS + SQUARE | 16384 + 32768 | 49152 | `0xC000` |
+| UP + RIGHT + CROSS | 16 + 32 + 16384 | 16432 | `0x4030` |
+| START + SELECT | 8 + 1 | 9 | `0x0009` |
+| L1 + R1 | 1024 + 2048 | 3072 | `0x0C00` |
+| L2 + R2 + L1 + R1 | 256 + 512 + 1024 + 2048 | 3840 | `0x0F00` |
+| All four direction buttons (UP + RIGHT + DOWN + LEFT) | 16 + 32 + 64 + 128 | 240 | `0x00F0` |
+| All four face buttons (TRIANGLE + CIRCLE + CROSS + SQUARE) | 4096 + 8192 + 16384 + 32768 | 61440 | `0xF000` |
+| All 16 buttons pressed | Sum of 2⁰ to 2¹⁵ | 65535 | `0xFFFF` |
 
 ## 3. Included Files
 
