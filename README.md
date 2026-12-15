@@ -1,4 +1,4 @@
-# ATK PS2 Gamepad Adapter for SPIKE/EV3
+# ATK PS2 Gamepad Adapter for SPIKE™/EV3
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/27ee7de4-bf99-4cb7-9c81-cbe5325ed6b0" />
 
 **PS2 Gamepad to LEGO® Sensor Interface Module — Technical Data Manual**
